@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Drink 2L of Water",
+    "completed": true
+  },
+  {
+    "id": 2,
+    "name": "Read the bible",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "name": "Run 5 miles",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "name": "Pray for 30 minutes",
+    "completed": true
+  },
+  {
+    "id": 5,
+    "name": "Study 1 hour programming",
+    "completed": false
+  }
+]

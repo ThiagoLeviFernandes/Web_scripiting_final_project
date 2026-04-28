@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker</title>
+  <meta name="description" content="A beautiful and simple habit tracker.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Modern typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="app-container">
+    <header>
+      <h1>My Habits</h1>
+      <div class="filters">
+        <button class="filter-btn active" id="btn-all" onclick="filterHabits('all')">All</button>
+        <button class="filter-btn" id="btn-active" onclick="filterHabits('active')">Active</button>
+        <button class="filter-btn" id="btn-completed" onclick="filterHabits('completed')">Completed</button>
+      </div>
+    </header>
+
+    <main>
+      <ul id="habit-list" class="habit-list">
+        <!-- Habits will be dynamically rendered here by JavaScript -->
+      </ul>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="tests.js"></script>
